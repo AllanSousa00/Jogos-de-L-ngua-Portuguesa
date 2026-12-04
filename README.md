@@ -146,3 +146,7 @@ em aparelhos físicos.
 |-- tools/                       # automação do workspace
 `-- .github/                     # integração contínua e publicação
 ```
+
+## Créditos, licenças e políticas
+
+Consulte [CREDITOS_E_DIREITOS.md](CREDITOS_E_DIREITOS.md) para créditos, autoria, termos dos recursos de terceiros e observações sobre direitos de uso.
